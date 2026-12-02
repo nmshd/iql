@@ -9,7 +9,7 @@ permissions: {}
 
 jobs:
   npm-audit:
-    uses: js-soft/github-actions/.github/workflows/dependency-security-maintenance.yml@a7da13b7ae22e1e97c0e2a7d5f58ce5aa27a3874 # main
+    uses: js-soft/github-actions/.github/workflows/dependency-security-maintenance.yml@main
     with:
       reviewers: nmshd/npm-dependency-update-reviewers
     secrets:
