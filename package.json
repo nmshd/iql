@@ -54,7 +54,7 @@
         }
     },
     "devDependencies": {
-        "@js-soft/eslint-config-ts": "2.0.18",
+        "@js-soft/eslint-config-ts": "2.0.19",
         "@js-soft/license-check": "1.0.17",
         "@types/jest": "30.0.0",
         "@types/lodash": "4.17.28",
@@ -63,7 +63,7 @@
         "jest-expect-message": "1.1.3",
         "lodash": "4.18.1",
         "peggy": "5.1.1",
-        "prettier": "3.10.1",
+        "prettier": "3.10.2",
         "ts-jest": "29.4.15",
         "typescript": "6.0.3",
         "webpack": "5.113.0",
